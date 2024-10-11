@@ -3,6 +3,6 @@ Este es un juego web basado en el clásico Battle Ship, desarrollado usando Java
 
 Contenido de la Wiki:
 
-Wareframe
-Look & Feel
-Algoritmo de la puntuación
+* Wareframe
+* Look & Feel
+* Algoritmo de la puntuación
