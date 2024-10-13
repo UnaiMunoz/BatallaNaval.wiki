@@ -1,1 +1,0 @@
-crear un esquema de les pàgines amb la navegació entre elles. Documentar-ho a la wiki del projecte.
