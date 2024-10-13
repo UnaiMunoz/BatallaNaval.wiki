@@ -1,4 +1,4 @@
-# Look & Feel del Proyecto Battleship
+# Look & Feel
 
 ## Temática General
 
