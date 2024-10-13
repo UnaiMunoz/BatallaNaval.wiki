@@ -1,46 +1,65 @@
-# Look & Feel
+# Wireframe y Navegación del Proyecto Battleship
 
-## Temática General
+## Esquema de las Páginas
 
-El diseño del juego **Battleship** sigue una temática náutica, acorde con el concepto del juego clásico de "Batalla Naval". El objetivo es crear una experiencia visual que transporte al usuario al ambiente de una batalla marítima, manteniendo un estilo moderno y atractivo para facilitar la jugabilidad en dispositivos web.
+A continuación, se presenta el esquema de las páginas principales del proyecto **Battleship** junto con la navegación entre ellas:
 
-## Colores Principales
+1. **Landing Page (index.php)**
+   - **Descripción:** Página principal donde el usuario puede elegir entre jugar una partida clásica o ver el "Hall of Fame".
+   - **Elementos principales:**
+     - Título del juego.
+     - Botón "Jugar Partida Clásica".
+     - Botón "Hall of Fame".
+     - Descripción del juego.
+   - **Navegación:**
+     - Botón "Jugar Partida Clásica" lleva a `game.php`.
+     - Botón "Hall of Fame" lleva a `ranking.php`.
 
-Se ha seleccionado una paleta de colores que refuerza la temática marítima, asegurando una interfaz clara y legible:
+2. **Página de Juego (game.php)**
+   - **Descripción:** Muestra el tablero de 10x10 con los barcos colocados de manera aleatoria. El usuario puede interactuar con el tablero para hacer clic en las casillas.
+   - **Elementos principales:**
+     - Tablero de juego 10x10.
+     - Temporizador visible.
+     - Contador de puntos.
+     - Botón para reiniciar la partida.
+   - **Navegación:**
+     - Al finalizar la partida (victoria o derrota), la página redirige a `win.php` o `lose.php`.
+     - En caso de victoria, el usuario tiene la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
 
-- **Azul Marino (#001f3f):** Representa el océano y será el color principal de fondo en las pantallas de juego.
-- **Blanco (#ffffff):** Para el texto y detalles en los botones, aportando claridad y contraste.
-- **Gris Acero (#d1d1d1):** Usado para las casillas del tablero antes de ser descubiertas, simulando la niebla de la guerra en el mar.
-- **Rojo (#ff4136):** Para las notificaciones de impacto ("Tocado" o "Tocado y Hundido") y otros mensajes de error o alerta.
-- **Verde (#2ecc40):** Para notificaciones de éxito, como la victoria o las acciones correctas.
-- **Amarillo (#ffdc00):** Usado para destacar opciones como los botones de acción y notificaciones de advertencia.
+3. **Página de Victoria (win.php)**
+   - **Descripción:** Muestra un mensaje de victoria al usuario junto con su puntuación final.
+   - **Elementos principales:**
+     - Mensaje de "¡Victoria!".
+     - Puntuación obtenida.
+     - Botones "Ranking" y "Inicio".
+   - **Navegación:**
+     - Botón "Ranking" lleva a `ranking.php`.
+     - Botón "Inicio" lleva a `index.php`.
 
-## Tipografía
+4. **Página de Derrota (lose.php)**
+   - **Descripción:** Muestra un mensaje de derrota al usuario.
+   - **Elementos principales:**
+     - Mensaje de "Has perdido".
+     - Botones "Ranking" y "Inicio".
+   - **Navegación:**
+     - Botón "Ranking" lleva a `ranking.php`.
+     - Botón "Inicio" lleva a `index.php`.
 
-Se ha elegido una fuente moderna y de fácil lectura, con el siguiente esquema:
+5. **Página de Ranking (ranking.php)**
+   - **Descripción:** Muestra el "Hall of Fame" con los mejores resultados de los jugadores, junto con sus nombres, puntuaciones y fechas.
+   - **Elementos principales:**
+     - Lista de los 25 mejores resultados.
+     - Paginador si hay más de 25 resultados.
+   - **Navegación:**
+     - Botón "Inicio" lleva a `index.php`.
 
-- **Fuente principal:** *Roboto* o *Arial* (en caso de no estar disponible). Estas fuentes sans-serif aseguran legibilidad tanto en dispositivos móviles como en escritorio.
-- **Estilos tipográficos:** 
-  - **Títulos:** Roboto Bold, 24px.
-  - **Texto principal:** Roboto Regular, 16px.
-  - **Botones:** Roboto Medium, 18px, en mayúsculas.
+## Navegación General entre Páginas
 
-## Estilo de los Elementos Interactivos
+- El flujo principal del juego es desde `index.php` a `game.php`, y dependiendo del resultado de la partida, se navega a `win.php` o `lose.php`.
+- En cualquier momento, el usuario puede volver al inicio o consultar el "Ranking" desde las páginas de victoria, derrota o la página principal.
+- La página `ranking.php` muestra los mejores resultados y permite la navegación de vuelta a la página de inicio (`index.php`).
 
-- **Botones:** Los botones principales de acción tendrán bordes redondeados, con un fondo azul marino y texto en blanco. Al pasar el cursor por encima (hover), cambiarán a un tono más oscuro de azul para indicar interactividad.
-- **Tablero de juego:** El tablero será una cuadrícula de 10x10 con casillas cuadradas de un tamaño que permita una visualización clara. Las casillas sin descubrir tendrán un color gris acero, mientras que las casillas descubiertas mostrarán agua (gris claro) o impacto (rojo para "tocado" y verde para "hundido").
-- **Efectos visuales:** Se incluirán sutiles efectos de animación, como desvanecimientos (fade) al mostrar mensajes de éxito o error, y transiciones suaves al clicar casillas o botones.
+## Diagrama del Wireframe
 
-## Imágenes y Estética General
+A continuación, se muestra un esquema visual simplificado de la navegación entre las páginas:
 
-- **Iconografía:** Las imágenes y gráficos serán simples pero efectivos, utilizando iconos de barcos, agua y explosiones para representar las acciones del juego. Estos gráficos se mantendrán en un estilo vectorial minimalista para no sobrecargar visualmente al usuario.
-- **Landing Page:** La pantalla principal tendrá una imagen de fondo difusa de una batalla naval, con un título grande y atractivo en la parte superior que invite a jugar. Se presentarán dos opciones principales: "Jugar partida clásica" y "Hall of Fame".
-- **Animaciones y Efectos:** Se añadirán pequeñas animaciones, como el movimiento de las olas en el fondo o un ligero "parpadeo" en los botones de acción al pasar el cursor.
-
-## Adaptabilidad y Responsividad
-
-El diseño está optimizado para diferentes tamaños de pantalla, asegurando que tanto en dispositivos móviles como en escritorio la experiencia de usuario sea coherente y cómoda. Los elementos se ajustarán automáticamente para mantener la claridad y usabilidad en pantallas pequeñas, y el tablero de juego será interactivo con gestos táctiles.
-
-## Estilo del CSS
-
-Todo el diseño y estilo visual se gestiona a través de un único archivo `style.css`, ubicado en la raíz del proyecto. Este archivo contiene la definición de todos los colores, fuentes, tamaños y estilos mencionados anteriormente, centralizando el manejo del look & feel del juego.
