@@ -14,6 +14,6 @@
  
 Turno 1:
 
-> Acción: El jugador elimina un barco de 2 casillas.
-> Puntos acumulados: 50 (puntos por tocar)×2 (longitud del barco)=10050 (puntos por tocar)×2 (longitud del barco)=100 puntos.
-> Descuento por tiempo: No se aplica, ya que se elimina el descuento del 25% durante los primeros 30 segundos.
+* > Acción: El jugador elimina un barco de 2 casillas.
+* > Puntos acumulados: 50 (puntos por tocar)×2 (longitud del barco)=10050 (puntos por tocar)×2 (longitud del barco)=100 puntos.
+* > Descuento por tiempo: No se aplica, ya que se elimina el descuento del 25% durante los primeros 30 segundos.
