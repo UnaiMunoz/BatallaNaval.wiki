@@ -20,30 +20,35 @@ Turno 1:
 Turno 2:
 
 * Acción: El jugador toca y hunde el barco de 2 casillas enemigo.
-* Puntos acumuladors: (50 + 50) x 2 = 200 puntos.
-* Descuento por tiempo: No se aplicarà durante toda la partida ya que ha eliminado el barco de 2 casillas.
+* Puntos acumuladors: 50 + 50 + 3000 = 3100 puntos.
 
 Turno 3:
 
 * Acción: El jugador hace un primer turno de agua.
-* Puntos acumulados: 200 puntos.
+* Puntos acumulados: 3100 puntos.
 
 Turno 4:
 
 * Acción: El jugador hace un segundo turno de agua.
-* Puntos acumulados: 200 puntos.
+* Puntos acumulados: 3100 puntos.
 
 Turno 5:
 
 * Acción: El jugador hace un tercer turno de agua.
-* Puntos acumulados: 200 puntos.
+* Puntos acumulados: 3100 puntos.
 
 Turno 6:
 
 * Acción: El jugador hace un cuarto turno de agua.
-* Puntos acumulados: 200 puntos. 
+* Puntos acumulados: 3100 puntos. 
 
 Turno 7:
 
 * Acción: El jugador toca un quinto enemigo.
-* Puntos acumulados: 200 - 50 = 150 puntos.
+* Puntos acumulados: 3100 - 50 = 3050 puntos.
+
+Turno Final:
+
+* Acción: El jugador toca y hunde el último barco.
+* Puntos acumulados: 3450 + 50 = 3500 puntos.
+* Bonus de tiempo: (3500 + Bonus Tiempo) = Puntos finales.
