@@ -63,13 +63,19 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
 
 A continuación, se muestra un esquema visual simplificado de la navegación entre las páginas:
 
+
 Esquema de la página index.php
+
 <img width="483" alt="image" src="https://github.com/user-attachments/assets/00398515-aa37-412f-a7a6-17a9c2d6fd81">
 
+
 Esquema de la página game.php
+
 <img width="495" alt="image" src="https://github.com/user-attachments/assets/c4039575-861d-4600-bc1d-848142388e84">
 <img width="495" alt="image" src="https://github.com/user-attachments/assets/13381ab5-db8f-49c7-93cd-b09334aa0e11">
 
+
 Esquema de la página ranking.php
+
 <img width="495" alt="image" src="https://github.com/user-attachments/assets/9d4fd5fa-00bf-4e44-b3e6-357fb7661160">
 
