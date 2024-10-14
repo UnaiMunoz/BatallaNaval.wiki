@@ -12,42 +12,42 @@
 
 ## Escenario de Partida
  
-Turno 1:
+**Turno 1:**
 
 * Acción: El jugador toca un barco enemigo.
 * Puntos acumulados: 50 puntos.
 
-Turno 2:
+**Turno 2:**
 
 * Acción: El jugador toca y hunde el barco de 2 casillas enemigo.
 * Puntos acumuladors: 50 + 50 + 3000 = 3100 puntos.
 
-Turno 3:
+**Turno 3:**
 
 * Acción: El jugador hace un primer turno de agua.
 * Puntos acumulados: 3100 puntos.
 
-Turno 4:
+**Turno 4:**
 
 * Acción: El jugador hace un segundo turno de agua.
 * Puntos acumulados: 3100 puntos.
 
-Turno 5:
+**Turno 5:**
 
 * Acción: El jugador hace un tercer turno de agua.
 * Puntos acumulados: 3100 puntos.
 
-Turno 6:
+**Turno 6:**
 
 * Acción: El jugador hace un cuarto turno de agua.
 * Puntos acumulados: 3100 puntos. 
 
-Turno 7:
+**Turno 7:**
 
 * Acción: El jugador toca un quinto enemigo.
 * Puntos acumulados: 3100 - 50 = 3050 puntos.
 
-Turno Final:
+**Turno Final:**
 
 * Acción: El jugador toca y hunde el último barco.
 * Puntos acumulados: 3450 + 50 = 3500 puntos.
