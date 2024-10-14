@@ -14,6 +14,36 @@
  
 Turno 1:
 
-* > Acción: El jugador elimina un barco de 2 casillas.
-* > Puntos acumulados: 50 (puntos por tocar)×2 (longitud del barco)=10050 (puntos por tocar)×2 (longitud del barco)=100 puntos.
-* > Descuento por tiempo: No se aplica, ya que se elimina el descuento del 25% durante los primeros 30 segundos.
+* Acción: El jugador toca un barco enemigo.
+* Puntos acumulados: 50 puntos.
+
+Turno 2:
+
+* Acción: El jugador toca y hunde el barco de 2 casillas enemigo.
+* Puntos acumuladors: (50 + 50) x 2 = 200 puntos.
+* Descuento por tiempo: No se aplicarà durante toda la partida ya que ha eliminado el barco de 2 casillas.
+
+Turno 3:
+
+* Acción: El jugador hace un primer turno de agua.
+* Puntos acumulados: 200 puntos.
+
+Turno 4:
+
+* Acción: El jugador hace un segundo turno de agua.
+* Puntos acumulados: 200 puntos.
+
+Turno 5:
+
+* Acción: El jugador hace un tercer turno de agua.
+* Puntos acumulados: 200 puntos.
+
+Turno 6:
+
+* Acción: El jugador hace un cuarto turno de agua.
+* Puntos acumulados: 200 puntos. 
+
+Turno 7:
+
+* Acción: El jugador toca un quinto enemigo.
+* Puntos acumulados: 200 - 50 = 150 puntos.
