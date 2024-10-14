@@ -1,7 +1,5 @@
 # Algoritmo para calcular los puntos
 
-***
-
 * Cada vez que el jugador toca un barco enemigo suma 50 puntos a su marcador.
 
 * Si el jugador haces más de 5 turnos seguidos sin tocar ningún barco, es decir, 5 turnos seguidos de agua le restan 50 puntos.
