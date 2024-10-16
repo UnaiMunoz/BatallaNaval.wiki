@@ -16,23 +16,20 @@ La paleta de colores elegida es:
 
 
 ## 3. Tipografía
-Las fuentes recomendadas son:
+Fuentes principales
 
-- **Roboto Mono** o **Courier New** para el estilo de código.
-- **Montserrat** o **Open Sans** para los textos generales.
-- **Fuentes con efecto glitch** para los títulos.
+- **Arial** o **Courier new** para los textos generales.
+- **Fuentes con efecto glitch** para el Easter Egg.
 
 ## 4. Estilo Visual
 El diseño visual incluye:
 
-- **Pantallas de código e interfaces digitales**.
-- **Tablero de juego** con líneas en azul neón sobre fondo negro.
-- **Efectos de glitch** para los impactos en los barcos.
+- **Tablero de juego** inspirado en el codigo binario.
+
 
 ## 5. Interacciones y Animaciones
-Los botones son **negros con bordes blancos** que cambian a **azul neón** al interactuar. Los impactos tienen efectos de glitch o distorsión digital. Sonidos de teclados y hacking complementan la experiencia.
+Los botones son **negros con bordes blancos** que cambian a **azul** al interactuar. Efectos de sonidos ambientados en videojuegos complementan la experiencia.
 
 ## 6. Barcos y Gráficos
-Los barcos representan dispositivos tecnológicos:
-- **Servidores grandes** para los barcos más grandes.
-- **Drones** o **antenas** para los pequeños.
+Los barcos representan redes a las cuales accedes en el momento que consigues todos sus codigos.
+
