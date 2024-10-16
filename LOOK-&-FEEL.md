@@ -10,7 +10,7 @@ La paleta de colores elegida es:
 
 - **Negro**: ![#000000](https://via.placeholder.com/15/000000/000000?text=+) `#000000` - Color predominante.
 - **Blanco**: ![#FFFFFF](https://via.placeholder.com/15/FFFFFF/FFFFFF?text=+) `#FFFFFF` - Para textos y elementos de contraste.
-- **Azul neón**: ![#00FFFF](https://via.placeholder.com/15/00FFFF/00FFFF?text=+) `#00FFFF` - Para botones y elementos destacados.
+- **Azul neón**: ![#3700ff](https://via.placeholder.com/15/00FFFF/00FFFF?text=+) `#00FFFF` - Para botones y elementos destacados.
 
 ## 3. Tipografía
 Las fuentes recomendadas son:
