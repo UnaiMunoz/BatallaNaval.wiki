@@ -1,7 +1,7 @@
 # Look & Feel
 
 ## 1. Temática General
-El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, sistemas de redes e interfaces digitales oscuras. La sensación general que se busca transmitir es un entorno de misterio, acceso no autorizado y operaciones encubiertas, utilizando una estética oscura.
+El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, sistemas de redes e interfaces digitales oscuras. La sensación general que se busca transmitir es un entorno de misterioso, de acceso no autorizado y operaciones encubiertas, utilizando una estética oscura.
 
 ## 2. Paleta de Colores
 La paleta de colores elegida es:
