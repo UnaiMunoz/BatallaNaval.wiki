@@ -8,9 +8,11 @@ El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, si
 ## 2. Paleta de Colores
 La paleta de colores elegida es:
 
-- **Negro**: ![#000000](https://via.placeholder.com/15/000000/000000?text=+) `#000000` - Color predominante.
-- **Blanco**: ![#FFFFFF](https://via.placeholder.com/15/FFFFFF/FFFFFF?text=+) `#FFFFFF` - Para textos y elementos de contraste.
-- **Azul neón**: ![#3700ff](https://via.placeholder.com/15/00FFFF/00FFFF?text=+) `#00FFFF` - Para botones y elementos destacados.
+- **Negro**: <div style="background-color:#000000;color:white;display:inline-block;padding:2px 5px;">#000000</div> - Color predominante.
+- **Blanco**: <div style="background-color:#FFFFFF;color:black;display:inline-block;padding:2px 5px;">#FFFFFF</div> - Para textos y elementos de contraste.
+- **Azul**: <div style="background-color:#3700ff;color:black;display:inline-block;padding:2px 5px;">#00FFFF</div> - Para botones y elementos destacados.
+
+
 
 ## 3. Tipografía
 Las fuentes recomendadas son:
