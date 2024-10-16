@@ -12,7 +12,7 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Botón "Hall of Fame".
      - Descripción del juego.
    - **Navegación:**
-     - Botón "Jugar Partida Clásica" lleva a `game.php`.
+     - Botón "Classic Game" lleva a `game.php`.
      - Botón "Hall of Fame" lleva a `ranking.php`.
 
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/285715d3-d339-4561-901f-2113d23866a4">
@@ -23,10 +23,9 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Tablero de juego 10x10.
      - Temporizador visible.
      - Contador de puntos.
-     - Sección de mensajes para mostrar el transcurso de la partida.
+     - Notificaciones que muestran el transcurso de la partida. 
    - **Navegación:**
-     - Al finalizar la partida (victoria o derrota), la página redirige a `win.php` o `lose.php`.
-     - En caso de victoria, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
+     - Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
 
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/e2fd237e-fb19-40bf-ae5a-5419b5e94ff7">
 
