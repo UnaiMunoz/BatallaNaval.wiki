@@ -5,7 +5,7 @@ Bienvenido a la wiki del juego Binary BattleShip. Aquí encontrarás toda la inf
 ## Índice
 
 - [WireFrame](BattleShip-Web-Game)
-- [Game Points](Algoritmo-de-Puntos)
+- [Algoritmo de Puntos](Algoritmo-de-Puntos)
 - [Look & Feel](Look-&-Feel)
 
 ## Descripción del Proyecto
