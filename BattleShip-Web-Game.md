@@ -27,12 +27,12 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
 
 <img width="851" alt="image" src="https://github.com/user-attachments/assets/f1e32786-bf7d-4f41-b06b-4e15c069011f">
 
-
-     - Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
+3. **Página de Juego (game.php)**
+- **Descripción:** Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
 
 <img width="851" alt="image" src="https://github.com/user-attachments/assets/f480246f-ecd8-4571-8afc-617d21065236">
 
-3. **Página de Ranking (ranking.php)**
+4. **Página de Ranking (ranking.php)**
    - **Descripción:** Muestra el "Hall of Fame" con los mejores resultados de los jugadores, junto con sus nombres, puntuaciones y fechas.
    - **Elementos principales:**
      - Lista de los 25 mejores resultados.
