@@ -4,14 +4,14 @@
 El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, sistemas de redes e interfaces digitales oscuras. La sensación general que se busca transmitir es un entorno de misterioso, de acceso no autorizado y operaciones encubiertas, utilizando una estética oscura.
 
 ## Página Principal
-![index](https://github.com/user-attachments/assets/c44132c6-ef74-463e-994d-3cf4aaf462b0)
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/1dd3ef08-0491-4fa9-a1e7-6c0d4e75bea5">
 
 ## Página Game:
-![game](https://github.com/user-attachments/assets/4be18056-6310-485a-9d44-d05487d912cb)
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/54e9fe65-d223-488f-bf9e-05b2ba26e121">
+
 
 ## Página Ranking
-![ranking](https://github.com/user-attachments/assets/d92237ef-2c5b-493f-bc3b-3b7665b54290)
-
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/979869d1-b134-4c43-8256-679117719ac5">
 
 ## 2. Paleta de Colores
 La paleta de colores elegida es:
