@@ -5,8 +5,8 @@ Bienvenido a la wiki del juego Battle Ship. Aquí encontrarás toda la informaci
 ## Índice
 
 - [WireFrame](BattleShip-Web-Game)
-- [Game Points](Game-Points)
-- [Look & Feel](LOOK-&-FEEL)
+- [Game Points](Algoritmo-de-Puntos)
+- [Look & Feel](Look-&-Feel)
 
 ## Descripción del Proyecto
 
