@@ -12,6 +12,7 @@ El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, si
 ## Página Ranking
 ![ranking](https://github.com/user-attachments/assets/d92237ef-2c5b-493f-bc3b-3b7665b54290)
 
+
 ## 2. Paleta de Colores
 La paleta de colores elegida es:
 
