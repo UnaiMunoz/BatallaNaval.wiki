@@ -16,7 +16,7 @@ El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, si
 ## 2. Paleta de Colores
 La paleta de colores elegida es:
 
-- **Negro**: ![#000000](https://via.placeholder.com/15/000000/000000?text=+) `#000000` - Color predominante.
+- **Negro**: ![#000000](https://via.placeholder.com/15/000000/000000?text=+) `#000000` - Color de los fondos.
 - **Blanco**: ![#FFFFFF](https://via.placeholder.com/15/FFFFFF/FFFFFF?text=+) `#FFFFFF` - Para textos y elementos de contraste.
 - **Azul**: ![#3700ff](https://via.placeholder.com/15/00FFFF/00FFFF?text=+) `#3700ff` - Para botones y elementos destacados.
 
