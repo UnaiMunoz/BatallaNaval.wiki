@@ -43,7 +43,20 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
 
 ![imatge](https://github.com/user-attachments/assets/355b71df-1420-4d7c-b386-d14ef5affabc)
 
-4. **Página de Ranking (ranking.php)**
+5. **Página Win/Lose (win.php/lose.php)**
+
+  - **Descripción:** Muestra la pagina de "Win" o "Lose" dependiendo de tu partida, si has ganado a la IA, seras dirigido a la página de win.php en cambio si la IA consigue ganarte iras a la página de lose.php
+   - **Elementos principales:**
+     - Opción de cambiar el nombre para guardarlo en el ranking.
+   - **Navegación:**
+     - Botón "Home" lleva a `index.php`.
+- Botón "Home" lleva a `index.php`.
+
+![imatge](https://github.com/user-attachments/assets/32db288b-abd3-46bf-a10f-3a7123f4d9ab)
+![imatge](https://github.com/user-attachments/assets/e0f834e5-b630-431a-825e-68f0fd642cb0)
+
+
+7. **Página de Ranking (ranking.php)**
    - **Descripción:** Muestra el "Hall of Fame" con los mejores resultados de los jugadores, junto con sus nombres, puntuaciones y fechas.
    - **Elementos principales:**
      - Lista de los 25 mejores resultados.
