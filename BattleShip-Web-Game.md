@@ -49,11 +49,12 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
    - **Elementos principales:**
      - Opción de cambiar el nombre para guardarlo en el ranking.
    - **Navegación:**
+     - Botón "Envia" envia los datos de nombre y puntos al ranking.
      - Botón "Home" lleva a `index.php`.
-- Botón "Home" lleva a `index.php`.
+     - Botón "Hall of Fame" lleva a `ranking.php`.
 
 ![imatge](https://github.com/user-attachments/assets/32db288b-abd3-46bf-a10f-3a7123f4d9ab)
-![imatge](https://github.com/user-attachments/assets/e0f834e5-b630-431a-825e-68f0fd642cb0)
+![imatge](https://github.com/user-attachments/assets/d8ed8d25-43ef-4f95-8dd6-8bdfa3d41572)
 
 
 7. **Página de Ranking (ranking.php)**
