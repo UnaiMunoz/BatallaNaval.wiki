@@ -26,7 +26,7 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Contador de puntos.
      - Notificaciones que muestran el transcurso de la partida. 
 
-<img width="851" alt="image" src="https://github.com/user-attachments/assets/f1e32786-bf7d-4f41-b06b-4e15c069011f">
+![imatge](https://github.com/user-attachments/assets/1875052b-7ca8-4b59-8156-844284a30805)
 
 3. **Página de Juego (game.php)**
 - **Descripción:** Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
