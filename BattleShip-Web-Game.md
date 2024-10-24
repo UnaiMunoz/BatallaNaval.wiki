@@ -31,7 +31,7 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
 3. **Página de Tutorial (game.php)**
 - **Descripción:** Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
 
-<img width="851" alt="image" src="https://github.com/user-attachments/assets/f480246f-ecd8-4571-8afc-617d21065236">
+![imatge](https://github.com/user-attachments/assets/a3aeee39-c48f-473b-b737-e2a83ba93017)
 
 4. **Página de Ranking (ranking.php)**
    - **Descripción:** Muestra el "Hall of Fame" con los mejores resultados de los jugadores, junto con sus nombres, puntuaciones y fechas.
