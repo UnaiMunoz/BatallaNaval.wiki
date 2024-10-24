@@ -18,15 +18,17 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
 
 ![imatge](https://github.com/user-attachments/assets/5397e4e2-3682-42bd-8c65-62f9d3cce5bb)
 
-2. **Página de Juego (game.php)**
+2. **Página de Tutorial (game.php)**
    - **Descripción:** Muestra el tablero de 10x10 con los barcos colocados de manera aleatoria. El usuario puede interactuar con el tablero para hacer clic en las casillas.
    - **Elementos principales:**
      - Tablero de juego 10x10.
      - Temporizador visible.
      - Contador de puntos.
-     - Notificaciones que muestran el transcurso de la partida. 
+     - Notificaciones que muestran el transcurso de la partida.
 
-3. **Página de Juego (game.php)**
+![imatge](https://github.com/user-attachments/assets/d9f1b760-dd80-469b-9f5b-3849bd975da7) 
+
+3. **Página de Tutorial (game.php)**
 - **Descripción:** Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
 
 <img width="851" alt="image" src="https://github.com/user-attachments/assets/f480246f-ecd8-4571-8afc-617d21065236">
