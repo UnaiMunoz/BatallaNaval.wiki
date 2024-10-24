@@ -1,1 +1,0 @@
-# Opcions Avançades
