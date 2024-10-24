@@ -8,9 +8,6 @@ En este modo, cada jugador dispone de **40 proyectiles**. El objetivo es hundir 
 ## 2. Modo de ataque especial
 Este modo permite realizar un ataque especial que consume **9 unidades de munición** de un solo disparo. El ataque afecta a **9 casillas** en forma de un bloque cuadrado (3x3).
 
-- **Con munición limitada**: el ataque especial se cuenta dentro de los 40 disparos.
-- **Sin munición limitada**: los jugadores disponen de un máximo de **2 ataques especiales** por partida.
-
 ## 3. Modo de barcos acorazados
 En este modo, los barcos están protegidos con armadura adicional, lo que requiere **varios impactos** para destruir cada celda de un barco. El color de las celdas cambiará tras cada impacto, indicando su nivel de destrucción.
 
