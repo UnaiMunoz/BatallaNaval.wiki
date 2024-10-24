@@ -12,6 +12,7 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Botón "Hall of Fame".
      - Descripción del juego.
    - **Navegación:**
+     - Botón "Tutorial" lleva a `game.php`.
      - Botón "Classic Game" lleva a `game.php`.
      - Botón "Hall of Fame" lleva a `ranking.php`.
 
