@@ -6,7 +6,7 @@
 
 * Si el jugador hunde un barco completo sin fallar un solo turno, los puntos acumulados se multiplicarán por la longitud del barco hundido.
 
-* Si en el los 2 primeros turnos el jugador elimina el barco de 2 casillas, se le sumaran 3000 puntos a su marcador.
+* Si en el los 4 primeros turnos el jugador elimina el barco de 4 casillas, se le sumaran 6000 puntos a su marcador.
 
 * El jugador recibirá una bonificación de puntos que dependerá del tiempo que tarde en completar el juego.
 
