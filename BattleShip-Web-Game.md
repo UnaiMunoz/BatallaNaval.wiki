@@ -33,6 +33,16 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
 
 ![imatge](https://github.com/user-attachments/assets/a3aeee39-c48f-473b-b737-e2a83ba93017)
 
+4. **Página de Classic Game (game.php)**
+   - **Descripción:** Muestra dos tableros de 10x10 con los barcos colocados de manera aleatoria. El tablero colocado a la izquierda de la pantalla es el del jugador, es decir, en el que ataca la IA y el de la derecha es en el que la IA tiene colocados sus barcos y es donde el jugador ataca.
+   - **Elementos principales:**
+     - 2 Tableros de juego 10x10.
+     - Temporizador visible.
+     - Contador de puntos.
+     - Notificaciones que muestran el transcurso de la partida.
+
+![imatge](https://github.com/user-attachments/assets/355b71df-1420-4d7c-b386-d14ef5affabc)
+
 4. **Página de Ranking (ranking.php)**
    - **Descripción:** Muestra el "Hall of Fame" con los mejores resultados de los jugadores, junto con sus nombres, puntuaciones y fechas.
    - **Elementos principales:**
