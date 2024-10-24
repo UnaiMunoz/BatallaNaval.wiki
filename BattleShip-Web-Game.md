@@ -16,7 +16,7 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Botón "Classic Game" lleva a `game.php`.
      - Botón "Hall of Fame" lleva a `ranking.php`.
 
-<img width="851" alt="image" src="https://github.com/user-attachments/assets/085c7b15-dc13-4e67-b7fd-33038be547e8">
+![imatge](https://github.com/user-attachments/assets/5397e4e2-3682-42bd-8c65-62f9d3cce5bb)
 
 2. **Página de Juego (game.php)**
    - **Descripción:** Muestra el tablero de 10x10 con los barcos colocados de manera aleatoria. El usuario puede interactuar con el tablero para hacer clic en las casillas.
@@ -25,8 +25,6 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Temporizador visible.
      - Contador de puntos.
      - Notificaciones que muestran el transcurso de la partida. 
-
-![imatge](https://github.com/user-attachments/assets/1875052b-7ca8-4b59-8156-844284a30805)
 
 3. **Página de Juego (game.php)**
 - **Descripción:** Al finalizar la partida, el usuario podrá escribir su nombre para guardarlo en el ranking y tendrá la opción de ir al "Ranking" (`ranking.php`) o volver al "Inicio" (`index.php`).
