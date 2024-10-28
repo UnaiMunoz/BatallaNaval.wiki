@@ -2,7 +2,7 @@
 
 ## 1. Tret inicial aleatori
 
-     - La IA comença la partida realitzant trets aleatoris sobre el tauler. Els primers tirs es fan sense cap patró fins que s’aconsegueix impactar una xarxa.
+- La IA comença la partida realitzant trets aleatoris sobre el tauler. Els primers tirs es fan sense cap patró fins que s’aconsegueix impactar una xarxa.
 
 ## 2. Detecció d'impacte
 
