@@ -8,6 +8,7 @@ Bienvenido a la wiki del juego Binary BattleShip. Aquí encontrarás toda la inf
 - [Algoritmo de Puntos](Algoritmo-de-Puntos)
 - [Look & Feel](Look-&-Feel)
 - [Opciones Avanzadas](Opciones-Avanzadas)
+- [Impementació IA](Impementació IA)
 
 ## Descripción del Proyecto
 
