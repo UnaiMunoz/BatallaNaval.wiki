@@ -6,7 +6,7 @@ El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, si
 ## Página Principal
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/1dd3ef08-0491-4fa9-a1e7-6c0d4e75bea5">
 
-## Página Game:
+## Página Tutorial:
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/54e9fe65-d223-488f-bf9e-05b2ba26e121">
 
 
