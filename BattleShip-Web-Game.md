@@ -41,7 +41,7 @@ A continuación, se presenta el esquema de las páginas principales del proyecto
      - Contador de puntos.
      - Notificaciones que muestran el transcurso de la partida.
 
-![imatge](https://github.com/user-attachments/assets/355b71df-1420-4d7c-b386-d14ef5affabc)
+![imatge](https://github.com/user-attachments/assets/bc889d9b-6586-4927-bf17-4fb20f069dc7)
 
 5. **Página Win/Lose (win.php/lose.php)**
 
