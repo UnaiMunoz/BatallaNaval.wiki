@@ -10,7 +10,7 @@ El juego sigue una **temática hacker**. Combina elementos de ciberseguridad, si
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/54e9fe65-d223-488f-bf9e-05b2ba26e121">
 
 ## Página Partida Clàssica
-![imatge](https://github.com/user-attachments/assets/5bd14512-8738-4819-8da2-54a4f82bbb04)
+![imatge](https://github.com/user-attachments/assets/f345a5f7-8fc7-4180-9584-678a9aa4f0e1)
 
 ## Página Ranking
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/979869d1-b134-4c43-8256-679117719ac5">
